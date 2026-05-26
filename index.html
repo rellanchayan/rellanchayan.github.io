@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chayan Rellan — AI Consultant</title>
+  <meta name="description" content="Chayan Rellan — AI Consultant. Building LLM systems, ML pipelines, and agent-orchestrated trading infrastructure." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Chayan Rellan</h1>
+      <p class="tagline">AI Consultant</p>
+    </header>
+
+    <section id="about">
+      <p>
+        I design and build AI systems — large language model applications, machine learning pipelines, and agent-orchestrated automation. Below is a selection of projects I've shipped.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <h3>Claude-Orchestrated Trading System</h3>
+        <p class="meta"><span class="tag">Agents</span> <span class="tag">LLM</span> <span class="tag">Python</span> <span class="tag">Alpaca</span></p>
+        <p>
+          A multi-agent paper-trading system orchestrated by Claude. A hard-coded "constitution" enforces position sizing, sector caps, frequency limits, and a strict denylist (no options, no shorts, no leverage). Specialized subagents — Scout, Macro, Analyst, Risk-Officer, Validator, Executor, Reporter — handle research, two-key approval, order placement via the Alpaca API, and Telegram-in-the-loop human approval for trades above a notional threshold. Every trade ships with a falsifiable thesis, sourced evidence, and an explicit invalidation signal.
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Algorithmic Trading</h3>
+        <p class="meta"><span class="tag">Quant</span> <span class="tag">Python</span></p>
+        <p>
+          Backtesting and signal-generation experiments on equity strategies — momentum, mean reversion, and factor combinations — with performance attribution against benchmarks.
+        </p>
+        <p><a href="https://github.com/rellanchayan/AlgorithmicTrading">github.com/rellanchayan/AlgorithmicTrading →</a></p>
+      </article>
+
+      <article class="project">
+        <h3>ChatPDF with LangChain</h3>
+        <p class="meta"><span class="tag">LLM</span> <span class="tag">RAG</span> <span class="tag">LangChain</span></p>
+        <p>
+          A retrieval-augmented chat interface for querying long PDF documents. Embeds + vector store + prompt chain wired through LangChain; answers cite specific passages from the source document.
+        </p>
+        <p><a href="https://github.com/rellanchayan/ChatPDFLangChain">github.com/rellanchayan/ChatPDFLangChain →</a></p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li>GitHub: <a href="https://github.com/rellanchayan">github.com/rellanchayan</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/chayan-rellan/">linkedin.com/in/chayan-rellan</a></li>
+        <li>Email: <a href="mailto:rellanchayan@gmail.com">rellanchayan@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Chayan Rellan</p>
+    </footer>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
