@@ -1,0 +1,13 @@
+name = "contact-form"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# Public, non-secret config. Safe to commit.
+[vars]
+ALLOWED_ORIGIN = "https://rellanchayan.github.io"
+CONTACT_TO = "rellanchayan@gmail.com"
+CONTACT_FROM = "onboarding@resend.dev"
+
+# The Resend key is NOT here. It is set as a secret:
+#   cd worker
+#   npx wrangler secret put RESEND_API_KEY
